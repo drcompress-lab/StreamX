@@ -1,0 +1,88 @@
+# StreamX - Privacy Policy
+
+## Location Information
+
+### iOS
+StreamX requests your location permission to provide localized content including:
+- **Local Radio Stations** - Finding radio stations in your area
+- **Local News** - Displaying news relevant to your region
+- **Weather Information** - Showing weather for your location
+
+Your location is determined using:
+- **GPS/CoreLocation** - Your device's built-in GPS (when available)
+- **Reverse Geocoding** - Converting GPS coordinates to city/country names
+
+**Your location data is NOT:**
+- Sent to third-party servers
+- Stored remotely
+- Used for advertising or tracking
+- Shared with any external services
+
+### macOS
+Since macOS does not have built-in GPS, StreamX uses:
+- **IP Geolocation** - Detecting your approximate location via IP address
+- **IP Geolocation Providers** - Your IP address is sent to:
+  - `ip-api.com` (primary)
+  - `ipinfo.io` (fallback)
+
+**Important Notes:**
+- IP geolocation is **less accurate** than GPS (typically ±50-100km)
+- If you use a **VPN**, your detected location may be inaccurate
+- Your location is **cached for 24 hours** to minimize API calls
+- All location data is **stored locally** on your device
+
+**IP Geolocation Privacy:**
+- We use these services to approximate your location
+- You can review their privacy policies at:
+  - ip-api.com privacy policy
+  - ipinfo.io privacy policy
+- Consider disabling VPN for more accurate location detection
+
+## Local vs. Remote Storage
+
+| Data | iOS | macOS |
+|------|-----|-------|
+| Location (City, Country) | Local cache | Local cache |
+| Latitude/Longitude | Local cache | Local cache |
+| GPS Data | Device only | N/A |
+| IP Address | Not collected | Not stored, sent to IP-Geo APIs |
+
+## Cache Details
+
+- **Duration**: 24 hours
+- **Storage**: Device local storage (UserDefaults)
+- **Purpose**: Avoid repeated API calls for location detection
+- **Deletion**: Automatically expires after 24 hours, or when app is uninstalled
+
+## Error Handling
+
+If location detection fails:
+- App automatically falls back to **system locale**
+- User is notified of the issue
+- All features continue to work with reduced accuracy
+
+## Third-Party Services Used
+
+| Service | Data Sent | Purpose |
+|---------|-----------|---------|
+| ip-api.com | Your IP address | Location detection (macOS) |
+| ipinfo.io | Your IP address | Backup location detection (macOS) |
+| Google News | Search query (city + country) | Fetch local news |
+| Open-Meteo | Latitude/Longitude | Fetch weather data |
+| Radio Browser API | Country code | Fetch radio stations |
+
+## User Control
+
+Users can:
+- **iOS**: Disable location in Settings → StreamX → Location → Never
+- **macOS**: Use a VPN to control location detection
+- The app will continue to work with system locale as fallback
+
+## Contact & Support
+
+For privacy concerns, contact: **[drcompress@gmail.com]**
+
+---
+
+**Last Updated**: 2026
+**Privacy Policy Version**: 1.0
